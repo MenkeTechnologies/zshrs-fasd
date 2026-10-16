@@ -13,7 +13,7 @@ dependencies = [
 
 [[package]]
 name = "fasd"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "regex",
  "znative",
@@ -56,6 +56,6 @@ checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
 name = "znative"
-version = "0.12.22"
+version = "0.13.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "52e9cca6ce19c5fa9b438777db08ff179d391c1a6da90223dda8b04019118442"
+checksum = "1be5451e1175fd9d8760ab96404bd99a6373a9282ca91d38a6f065bbaf23d046"
