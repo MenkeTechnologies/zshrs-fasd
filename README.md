@@ -81,7 +81,7 @@ d <partial-dir>
 | `fasd [q…]`    | files + dirs       | the underlying command                   |
 | `fasd_cd [q…]` | directories        | `cd` to the match — what `j` calls       |
 
-Flags mirror fasd: `-a`/`-d`/`-f` kind, `-s` scores, `-l` list, `-i` interactive select, `-r` rank / `-t` recency ordering, `-R` reverse, `-e <cmd>` execute on the result, `-N` select the Nth entry, `-A`/`-D` add/delete.
+Flags mirror fasd: `-a`/`-d`/`-f` kind, `-s` scores, `-l` list, `-i` scored list then best match (no interactive prompt), `-r` rank / `-t` recency ordering, `-R` reverse, `-e <cmd>` execute on the result, `-N` select the Nth entry, `-A`/`-D` add/delete.
 
 `fasd` also takes the sub-commands the shell hook and completion use directly:
 
